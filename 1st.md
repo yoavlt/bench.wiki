@@ -1,4 +1,6 @@
 ## Clojure http-kit 
+
+```sh:
 ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:4000/showdown"
 Running 30s test @ http://127.0.0.1:4000/showdown
   4 threads and 100 connections
@@ -9,6 +11,8 @@ Running 30s test @ http://127.0.0.1:4000/showdown
   Socket errors: connect 0, read 44, write 0, timeout 0
 Requests/sec:  86719.21
 Transfer/sec:     12.24MB
+
+
  ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:4000/render/html"
 Running 30s test @ http://127.0.0.1:4000/render/html
   4 threads and 100 connections
@@ -19,8 +23,11 @@ Running 30s test @ http://127.0.0.1:4000/render/html
   Socket errors: connect 0, read 49, write 0, timeout 0
 Requests/sec:  54524.84
 Transfer/sec:     47.48MB
+```
 
 ## Elixir Plug
+
+```sh:
  ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:3999/showdown"
 Running 30s test @ http://127.0.0.1:3999/showdown
   4 threads and 100 connections
@@ -39,3 +46,4 @@ Running 30s test @ http://127.0.0.1:3999/render/html
   1486911 requests in 30.08s, 1.26GB read
 Requests/sec:  49436.17
 Transfer/sec:     42.86MB
+```
