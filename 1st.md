@@ -47,3 +47,25 @@ Running 30s test @ http://127.0.0.1:3999/render/html
 Requests/sec:  49436.17
 Transfer/sec:     42.86MB
 ```
+
+## Go net/http
+
+ ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:4001/body/showcase"
+Running 30s test @ http://127.0.0.1:4001/body/showcase
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     2.81ms    2.02ms  64.36ms   96.07%
+    Req/Sec     9.34k     1.57k   12.12k    75.58%
+  1115042 requests in 30.05s, 141.43MB read
+Requests/sec:  37111.70
+Transfer/sec:      4.71MB
+
+ ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:4001/render/html"
+Running 30s test @ http://127.0.0.1:4001/render/html
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    14.44ms    3.11ms  40.29ms   70.64%
+    Req/Sec     1.74k   112.06     1.95k    83.17%
+  207810 requests in 30.02s, 173.81MB read
+Requests/sec:   6921.87
+Transfer/sec:      5.79MB
