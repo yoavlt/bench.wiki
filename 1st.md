@@ -71,3 +71,26 @@ Running 30s test @ http://127.0.0.1:4001/render/html
 Requests/sec:   6921.87
 Transfer/sec:      5.79MB
 ```
+
+## Nodejs express
+
+```sh:
+ ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:3000/body/showdown"
+Running 30s test @ http://127.0.0.1:3000/body/showdown
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    35.69ms    5.65ms 109.60ms   74.68%
+    Req/Sec   703.90    101.18     0.98k    72.17%
+  84168 requests in 30.06s, 17.10MB read
+Requests/sec:   2800.43
+Transfer/sec:    582.51KB
+ ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:3000/render/html"
+Running 30s test @ http://127.0.0.1:3000/render/html
+  4 threads and 100 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    42.02ms    8.26ms 103.74ms   78.80%
+    Req/Sec   597.77    100.35   838.00     69.08%
+  71482 requests in 30.04s, 66.53MB read
+Requests/sec:   2379.25
+Transfer/sec:      2.21MB
+```
