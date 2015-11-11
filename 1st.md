@@ -50,6 +50,7 @@ Transfer/sec:     42.86MB
 
 ## Go net/http
 
+```sh:
  ~  wrk -t4 -c100 -d30S --timeout 2000 "http://127.0.0.1:4001/body/showcase"
 Running 30s test @ http://127.0.0.1:4001/body/showcase
   4 threads and 100 connections
@@ -69,3 +70,4 @@ Running 30s test @ http://127.0.0.1:4001/render/html
   207810 requests in 30.02s, 173.81MB read
 Requests/sec:   6921.87
 Transfer/sec:      5.79MB
+```
